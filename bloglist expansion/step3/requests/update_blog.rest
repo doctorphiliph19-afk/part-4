@@ -1,0 +1,13 @@
+### 1. List blogs first and copy a real "id" from the response
+GET http://localhost:3003/api/blogs
+
+### 2. Replace REPLACE_WITH_ID below with the copied id, then send
+PUT http://localhost:3003/api/blogs/REPLACE_WITH_ID
+Content-Type: application/json
+
+{
+  "title": "Updated title",
+  "author": "Updated author",
+  "url": "http://example.com/updated",
+  "likes": 100
+}

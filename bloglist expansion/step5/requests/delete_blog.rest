@@ -1,0 +1,2 @@
+### Replace :id with an actual blog id
+DELETE http://localhost:3003/api/blogs/REPLACE_WITH_ID "6a18468cfef141f94080b7bc"
